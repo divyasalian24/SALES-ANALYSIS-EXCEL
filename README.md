@@ -1,4 +1,4 @@
-# Sales_dashboard_IN_Excel
+# Sales Dashboard Using EXCEL
 
 This repository showcases a Sales Dashboard designed in Excel, providing an interactive and visual analysis of sales performance.
 
